@@ -7,7 +7,7 @@ Aquí también se guardarán todas las firmas HTML que vaya haciendo para los co
 - [Delegación de Estudiantes de la Facultad de Ciencias (DEFC)](https://defc.ugr.es)
 - [Delegación General de Estudiantes (DGE)](https://dge.ugr.es)
 - [Asociación de Estudiantes de Matemáticas y Estadística de la UGR (AMAT)](https://amatugr.es)
-- [Coordinadora de Representantes de Estudiantes de Universidades Públicas (CREUP)](https://www.creup.es)
+- [Coordinadora de Representantes de Estudiantes de Universidades Públicas (CREUP)](https://www.creup.es) _(solo como referencia: sus firmas se generan ahora en la Intranet de CREUP)_
 - [XXVI Encuentro Nacional de Estudiantes de Matemáticas (ENEM)](https://enem.anem.es/2025) _(edición de 2025, histórica)_
 - [Consell d'Estudiants UPV (CEUPV)](https://ceupv.es)
 
@@ -64,6 +64,9 @@ Y cuando no cargan, así:
 ![Firma de Iván Salido Cobo como Secretario de AMAT en la que los iconos no cargan](img/amat-no-icons.png)
 
 ### Ejemplo de firma de CREUP
+
+> [!NOTE]
+> Desde diciembre de 2026, las firmas reales de CREUP se generan en la Intranet de CREUP: cada persona obtiene la suya desde su perfil (`/perfil/firma-correo`). La configuración de CREUP de este repositorio y las firmas de `CREUP/` se conservan solo como referencia, con la misma dirección y el mismo texto legal que usa la Intranet. Las capturas de abajo todavía muestran el pie anterior.
 
 Cuando los iconos cargan, la firma se debería de ver así:
 
